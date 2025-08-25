@@ -13,7 +13,7 @@ class Paket extends Model
     protected $fillable = [
         'paket_adi', 'dakika', 'sms', 'internet'
     ];
-
+ 
     // Paket ile ilişkili kullanıcılar
     public function kullanicilar()
     {

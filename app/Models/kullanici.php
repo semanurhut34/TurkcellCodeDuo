@@ -21,5 +21,7 @@ class Kullanici extends Model
     {
         return $this->belongsTo(Paket::class, 'mevcut_paket', 'paket_adi');
     }
+ 
+
     
 }
